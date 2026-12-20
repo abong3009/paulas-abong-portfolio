@@ -7,7 +7,7 @@
 :root{--navy:#15324b;--blue:#24617b;--ink:#263746;--muted:#607484;--paper:#f5f8fa;--line:#dce5eb}
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
 header{background:linear-gradient(135deg,#102b42,#24617b);color:white;padding:65px 22px 52px}
-.wrap{max-width:980px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;opacity:.85}
+.wrap{max-width:980px;margin:auto}.hero{display:flex;align-items:center;justify-content:space-between;gap:32px}.hero-copy{flex:1;min-width:0}.profile-photo{width:176px;height:220px;object-fit:cover;object-position:center 25%;border:3px solid rgba(255,255,255,.85);border-radius:14px;box-shadow:0 8px 24px #071b2b55;flex-shrink:0}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;opacity:.85}
 h1{font-size:clamp(2.2rem,6vw,3.7rem);line-height:1.1;margin:12px 0}
 .tagline{font-size:1.08rem;max-width:700px;color:#e0edf3}
 .contact{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:.92rem}.contact a{color:white}
@@ -23,13 +23,16 @@ p{margin:6px 0 12px}.muted{color:var(--muted)}.grid{display:grid;grid-template-c
 .tag{display:inline-block;background:#eaf2f6;color:#204f67;border-radius:20px;padding:4px 10px;margin:4px 5px 2px 0;font-size:.82rem}
 .notice{border-left:4px solid #d19a39;background:#fff8e9;padding:12px 15px;border-radius:5px;font-size:.9rem}
 footer{text-align:center;padding:25px;color:var(--muted);font-size:.85rem}
-@media(max-width:600px){header{padding-top:43px}.section{padding:19px}}
+@media(max-width:600px){header{padding-top:35px}.hero{align-items:flex-start;gap:16px}.profile-photo{width:112px;height:145px}.section{padding:19px}}
 </style></head><body>
-<header><div class="wrap">
+<header><div class="wrap hero">
+<div class="hero-copy">
 <div class="eyebrow">Professional career portfolio</div><h1>Paulas Abong</h1>
 <div class="tagline">Medical Biotechnology | Laboratory Science | Research &amp; Technology</div>
 <div class="contact"><span>Kenya</span><span>Phone: <a href="tel:+254792836899">+254 792 836 899</a></span><span>Email: <a href="mailto:abongpaulas@gmail.com">abongpaulas@gmail.com</a></span></div>
 <div class="actions"><a class="btn" href="#experience">Explore my experience</a><a class="btn outline" href="Paulas_Abong_Professional_Portfolio.pdf">View / download PDF</a></div>
+</div>
+<img class="profile-photo" src="profile-photo.jpg" alt="Professional photograph of Paulas Abong">
 </div></header>
 <nav><div class="wrap"><a href="#profile">Profile</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#references">References</a></div></nav>
 <main class="wrap">
@@ -58,5 +61,5 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:.85rem}
 <section class="section"><h2>Professional Strengths</h2>
 <span class="tag">Diligent</span><span class="tag">Adaptable</span><span class="tag">Willing to learn</span><span class="tag">Teamwork</span><span class="tag">Attention to procedure</span><span class="tag">Scientific documentation</span></section>
 <section class="section" id="references"><h2>References</h2><p>Available upon request. Add referees only after obtaining their permission and confirming their current contact details.</p></section>
-<div class="notice"><b>Final profile note:</b> Profile photograph to be added. Before submitting, verify attachment dates, official organization names and each experience statement. Add certificates and project evidence where available.</div>
+<div class="notice"><b>Final profile note:</b> Before submitting, verify attachment dates, official organization names and each experience statement. Add certificates and project evidence where available.</div>
 </main><footer>© 2026 Paulas Abong · Professional Portfolio</footer></body></html>
